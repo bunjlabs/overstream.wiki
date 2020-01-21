@@ -1,0 +1,1 @@
+Overstream has a API integration with [Open Broadcast Software](https://github.com/obsproject/obs-studio) using [obs-websocket](https://github.com/Palakis/obs-websocket) plugin.
