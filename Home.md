@@ -1,0 +1,1 @@
+**Overstream** is free and open source highly customizable server software for service integration and automation primarily developed for streamers. Can be run on any platform that supports Java 11. This project is under active development.
