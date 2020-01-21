@@ -1,0 +1,1 @@
+**CommandServer** is a simple websocket server that used as terminal for executing registered [commands](Commands).
