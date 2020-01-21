@@ -1,0 +1,1 @@
+**StoreKeeper** is a [Redux](https://github.com/reduxjs/redux) like state container.
