@@ -1,0 +1,1 @@
+**MessageServer** is a websocket server that broadcast all internal events and state changes to connected clients.
