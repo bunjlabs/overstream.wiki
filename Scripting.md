@@ -1,0 +1,1 @@
+**Overstream** is primarily extendable by [Groovy](http://groovy-lang.org/) scripts. Any groovy script have access to all server modules and can interact with them.
