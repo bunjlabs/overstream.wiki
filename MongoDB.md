@@ -1,0 +1,1 @@
+Overstream use **MongoDB** mainly for state persistence. Any extension or script can use internal MongoDatabase instance as flexible data storage.
